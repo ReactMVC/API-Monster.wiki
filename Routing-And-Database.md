@@ -47,7 +47,7 @@ To create a controller, you can create a new PHP file in the `App/Controllers` d
 ```php
 namespace Monster\App\Controllers;
 
-class UserController extends Controller
+class UserController
 {
     public function index()
     {
@@ -95,7 +95,7 @@ In the controller method, you can retrieve the parameter value using the corresp
 ```php
 namespace Monster\App\Controllers;
 
-class UserController extends Controller
+class UserController
 {
     public function show($id)
     {
