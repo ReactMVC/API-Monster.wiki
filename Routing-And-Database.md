@@ -23,6 +23,14 @@ Route::put('/users/{id}', 'UserController@update');
 Route::delete('/users/{id}', 'UserController@delete');
 ```
 
+You can also create your routes as closures like this:
+ 
+```php
+Route::get('/api', function () {
+    echo "hello";
+});
+```
+
 ### Grouping Routes
 
 You can group related routes together and apply a common prefix to all of them using the `group` method. The `group` method takes two parameters: a prefix and a callback function that defines the routes within the group.
