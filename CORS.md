@@ -14,7 +14,7 @@ This document serves as a comprehensive guide to Cross-Origin Resource Sharing (
 8. [Security Considerations](#security-considerations)
 9. [Conclusion](#conclusion)
 10. [Additional Resources](#additional-resources)
-11. [CORS Model](#CORS-Model)
+11. [CORS Model](#cors-model)
 
 ## Introduction to CORS
 
