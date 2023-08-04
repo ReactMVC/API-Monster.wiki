@@ -44,11 +44,11 @@ Preflight requests are used for non-simple requests. These requests are automati
 
 To handle CORS on the server, you need to configure the server to respond with the appropriate CORS headers. These headers include:
 
-- Access-Control-Allow-Origin: Specifies the origins allowed to access the resource.
-- Access-Control-Allow-Methods: Specifies the HTTP methods allowed for the resource.
-- Access-Control-Allow-Headers: Specifies the custom headers allowed for the resource.
-- Access-Control-Allow-Credentials: Indicates whether the resource supports user credentials in requests.
-- Access-Control-Max-Age: Specifies how long the preflight request results can be cached.
+- `Access-Control-Allow-Origin:` Specifies the origins allowed to access the resource.
+- `Access-Control-Allow-Methods:` Specifies the HTTP methods allowed for the resource.
+- `Access-Control-Allow-Headers:` Specifies the custom headers allowed for the resource.
+- `Access-Control-Allow-Credentials:` Indicates whether the resource supports user credentials in requests.
+- `Access-Control-Max-Age:` Specifies how long the preflight request results can be cached.
 
 The specific server-side configuration depends on the technology stack you're using. Refer to the documentation of your server framework or web server to learn how to configure CORS.
 
