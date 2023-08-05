@@ -93,16 +93,16 @@ This PHP Class provides a simple way to handle Cross-Origin Resource Sharing (CO
 ```php
 use Monster\App\Models\CORS;
 
-// Define CORS settings
-$allowedOrigins = array('http://example.com', 'https://example.com');
-$allowedMethods = array('GET', 'POST', 'PUT', 'DELETE');
-$allowedHeaders = array('Content-Type', 'Authorization');
-$exposedHeaders = array('X-Custom-Header');
-$maxAge = 3600;
-$allowCredentials = true;
-
 // Create a new instance of the CORS class
-$cors = new CORS($allowedOrigins, $allowedMethods, $allowedHeaders, $exposedHeaders, $maxAge, $allowCredentials);
+$cors = new CORS();
+
+// Define CORS settings
+$cors->origin(array('http://example.com', 'https://example.com'));
+$cors->methods(array('GET', 'POST', 'PUT', 'DELETE'));
+$cors->headers(array('Content-Type', 'Authorization'));
+$cors->expose(array('X-Custom-Header'));
+$cors->maxAge(3600)
+$cors->credentials(true)
 ```
 
 3. Call the `setHeaders` method to set the CORS headers based on the configured settings.
@@ -114,16 +114,14 @@ $cors->setHeaders();
 
 ## Methods
 
-### `__construct($allowedOrigins = array(), $allowedMethods = array(), $allowedHeaders = array(), $exposedHeaders = array(), $maxAge = 0, $allowCredentials = false)`
-
 The constructor method initializes the CORS settings.
 
-- `$allowedOrigins` (array): An array of allowed origins. Defaults to an empty array.
-- `$allowedMethods` (array): An array of allowed HTTP methods. Defaults to an empty array.
-- `$allowedHeaders` (array): An array of allowed headers. Defaults to an empty array.
-- `$exposedHeaders` (array): An array of exposed headers. Defaults to an empty array.
-- `$maxAge` (int): The maximum age of the preflight request result cache, in seconds. Defaults to 0.
-- `$allowCredentials` (bool): Whether to allow credentials (e.g., cookies, authorization headers). Defaults to false.
+- `$cors->origin` (array): An array of allowed origins. Defaults to an empty array.
+- `$cors->methods` (array): An array of allowed HTTP methods. Defaults to an empty array.
+- `$cors->headers` (array): An array of allowed headers. Defaults to an empty array.
+- `$cors->expose` (array): An array of exposed headers. Defaults to an empty array.
+- `$cors->maxAge` (int): The maximum age of the preflight request result cache, in seconds. Defaults to 0.
+- `$cors->credentials` (bool): Whether to allow credentials (e.g., cookies, authorization headers). Defaults to false.
 
 ### `setHeaders()`
 
@@ -144,15 +142,14 @@ class AppController
 {
     public function index()
     {
-        $corsHeaders = new CORS(
-            array('https://example.com', 'http://localhost:8080'),
-            array('GET', 'POST', 'PUT', 'DELETE'),
-            array('Content-Type', 'Authorization'),
-            array(),
-            0,
-            true
-        );
-        $corsHeaders->setHeaders();
+        $cors = new CORS();
+        $cors->origin(['https://example.com', 'http://localhost:7000'])
+            ->methods(['GET', 'POST'])
+            ->headers(['Content-Type', 'Authorization'])
+            ->expose(['Content-Length'])
+            ->maxAge(0)
+            ->credentials(false)
+            ->setHeaders();
 
         echo "Hello";
     }
