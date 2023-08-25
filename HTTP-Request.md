@@ -125,4 +125,40 @@ class Test
 ```
 This `index` method makes a POST request to 'https://example.com/api/users' with a JSON payload, and then checks the status code of the response to determine if the request was successful.
 
+### cURL Errors
+```php
+<?php
+
+namespace Monster\App\Controllers;
+
+use Monster\App\Models\Http;
+
+class AppController
+{
+    public function index()
+    {
+        $http = new Http();
+
+        $http->Url('https://api.example.com/users/login')
+            ->Method('POST')
+            ->Headers([
+                'Content-Type: application/x-www-form-urlencoded',
+                'Host: example.com'
+            ])
+            ->Body('username=h3dev&password=123456')
+            ->Timeout(0);
+
+        try {
+            $response = $http->Send();
+            $statusCode = $http->getStatus();
+            echo "<br />Status Code: $statusCode<br />";
+            echo $response;
+        } catch (\Exception $e) {
+            echo '<br />Error: ' . $e->getMessage();
+        }
+    }
+}
+```
+
+
 To continue with the documentation and examples of HTTP requests, refer to the HTTPMonster repository at https://github.com/ReactMVC/HTTPMonster. However, in the API-Monster framework, use "Http" as the class name instead of HTTPMonster.
