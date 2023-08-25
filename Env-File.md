@@ -54,3 +54,7 @@ class AppController
     }
 }
 ```
+Space in the config file has no meaning and is allowed.
+```env
+APP_URL    =   "https://google.com"
+```
