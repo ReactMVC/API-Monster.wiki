@@ -35,7 +35,7 @@ USER_NAME="Hossein Pira"
 USER_URL=http://localhost:8000/user/123456
 ```
 ## A larger example:
-```
+```php
 <?php
 
 namespace Monster\App\Controllers;
