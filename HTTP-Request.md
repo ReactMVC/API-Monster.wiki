@@ -36,17 +36,6 @@ This method sets a cURL option for the request.
 $http->Option(CURLOPT_RETURNTRANSFER, true);
 ```
 
-#### Setting Multi Options
-
-Sets default cURL options for the request. You can modify these defaults by calling the `setDefaults()` method:
-
-```php
-$http->setDefaults([
-    CURLOPT_SSL_VERIFYHOST => 2,
-    CURLOPT_SSL_VERIFYPEER => true
-]);
-```
-
 #### Timeout
 
 This method sets the request timeout in seconds.
