@@ -1,7 +1,7 @@
 # Views
 In controllers or functions, you can easily call your theme and display the site template to the user.
 
-For this, we use the view function that was added in version 1.6.2. This function can also send data.
+For this, we use the view function that was added in version 1.6.5. This function can also send data.
 ```php
 <?php
 
