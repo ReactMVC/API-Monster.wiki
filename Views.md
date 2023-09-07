@@ -83,7 +83,7 @@ To display them, just write the key name of the array as a variable.
 ```
 
 ## Javascript PHP Data
-To use php variables in JavaScript, it is enough to set the value of true to the third value of view.
+To use php variables in JavaScript, it is enough to set the value of true to `the third value of view`.
 ```php
 <?php
 
