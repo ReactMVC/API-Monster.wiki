@@ -93,7 +93,7 @@ class AppController
 {
     public function post()
     {
-        view("blog.post", [
+        view("about", [
             'name' => 'Hossein',
             'age' => 19
         ], true);
