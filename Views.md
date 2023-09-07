@@ -1,4 +1,4 @@
-# Views
+## Views
 In controllers or functions, you can easily call your theme and display the site template to the user.
 
 For this, we use the view function that was added in version 1.6.6. This function can also send data.
@@ -80,4 +80,23 @@ To display them, just write the key name of the array as a variable.
 </body>
 
 </html>
+```
+
+## Javascript PHP Data
+To use php variables in JavaScript, it is enough to set the value of true to the third value of view.
+```php
+<?php
+
+namespace Monster\App\Controllers;
+
+class AppController
+{
+    public function post()
+    {
+        view("blog.post", [
+            'name' => 'Hossein',
+            'age' => 19
+        ], true);
+    }
+}
 ```
