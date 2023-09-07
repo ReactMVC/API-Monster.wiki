@@ -100,3 +100,4 @@ class AppController
     }
 }
 ```
+And use it in JavaScript. (just type `monster` before each data)
