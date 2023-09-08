@@ -4,3 +4,4 @@
 - 4 - [CORS](https://github.com/ReactMVC/API-Monster/wiki/CORS)
 - 5 - [Env File](https://github.com/ReactMVC/API-Monster/wiki/Env-File)
 - 6 - [Views](https://github.com/ReactMVC/API-Monster/wiki/Views)
+- 7 - [Language](https://github.com/ReactMVC/API-Monster/wiki/Language)
