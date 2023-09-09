@@ -5,3 +5,4 @@
 - 5 - [Env File](https://github.com/ReactMVC/API-Monster/wiki/Env-File)
 - 6 - [Views](https://github.com/ReactMVC/API-Monster/wiki/Views)
 - 7 - [Language](https://github.com/ReactMVC/API-Monster/wiki/Language)
+- 8 - [SPA Without API](https://github.com/mohammadali-arjomand/singlightjs/wiki/Monster)
