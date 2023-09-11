@@ -6,3 +6,4 @@
 - 6 - [Views](https://github.com/ReactMVC/API-Monster/wiki/Views)
 - 7 - [Language](https://github.com/ReactMVC/API-Monster/wiki/Language)
 - 8 - [SPA Without API](https://github.com/mohammadali-arjomand/singlightjs/wiki/Monster)
+- 9 - [Data Validation](https://github.com/ReactMVC/API-Monster/wiki/Data-Validation)
