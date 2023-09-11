@@ -52,3 +52,23 @@ class HomeController
 ```php
 'username' => 'required|regex:/^[a-zA-Z0-9_]+$/'
 ```
+## Translation
+To translate the errors into the third value of the Validation class, enter the name of your language file located in the routes/lang/errors folder. For example en.php file:
+```php
+<?php
+
+return [
+    'required' => 'The :key field is required.',
+    'min' => 'The :key must be at least :value characters.',
+    'max' => 'The :key may not be greater than :value characters.',
+    'email' => 'The :key must be a valid email address.',
+    'regex' => 'The :key format is invalid.',
+    'number' => 'The :key field must be a number.',
+    'url' => 'The :key must be a valid URL.',
+    'error' => 'Unknown error for :key',
+];
+```
+```php
+$validator = new Validation($data, $rules, 'en');
+```
+The default language is English. I hope you enjoy this model as well as the previous models.
