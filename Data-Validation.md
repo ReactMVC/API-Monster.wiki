@@ -48,3 +48,7 @@ class HomeController
 }
 
 ```
+## Custom Regular Expression Rules (Regex)
+```php
+'description' => 'required|regex:/^(Hello|hello).*\.$/i',
+```
