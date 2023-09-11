@@ -50,5 +50,5 @@ class HomeController
 ```
 ## Custom Regular Expression Rules (Regex)
 ```php
-'description' => 'required|regex:/^(Hello|hello).*\.$/i',
+'username' => 'required|regex:/^[a-zA-Z0-9_]+$/'
 ```
