@@ -72,3 +72,17 @@ return [
 $validator = new Validation($data, $rules, 'en');
 ```
 The default language is English. I hope you enjoy this model as well as the previous models.
+## Foreach Errors
+```php
+if ($validator->validate()) {
+    echo "Validation passed! 😄";
+} else {
+    // Get the validation errors
+    $errors = $validator->getErrors();
+    foreach ($errors as $field => $messages) {
+        foreach ($messages as $message) {
+            echo "Error in field '{$field}': {$message}  😢<br />";
+        }
+    }
+}
+```
