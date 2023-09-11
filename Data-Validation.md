@@ -53,7 +53,7 @@ class HomeController
 'username' => 'required|regex:/^[a-zA-Z0-9_]+$/'
 ```
 ## Translation
-To translate the errors into `the third value of the Validation class`, enter the name of your language file located in the `routes/lang/errors` folder. For example en.php file:
+To translate the errors into `the third value of the Validation class`, enter the name of your language file located in the `routes/lang/errors` folder. For example `en.php` file:
 ```php
 <?php
 
